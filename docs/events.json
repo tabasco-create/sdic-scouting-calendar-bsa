@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-11-29T21:17:42Z",
- "updated_at": "2026-11-24T23:02:20Z",
+ "checked_at": "2026-12-01T03:52:20Z",
+ "updated_at": "2026-12-01T03:52:20Z",
  "tracking_since": "2026-10-08T01:50:57Z",
  "events": [
   {
@@ -902,6 +902,15 @@
    "time": null,
    "location": "San Diego Youth Aquatic Center, 1750 Fiesta Island Rd, San Diego, CA 92109",
    "url": "https://www.sdicscouting.org/events/complete-angler-weekend"
+  },
+  {
+   "uid": "roundtable-coastal-sage-20271209",
+   "title": "Coastal Sage Roundtable",
+   "start": "2027-12-09",
+   "end": "2027-12-09",
+   "time": "6:30 PM – 8:00 PM",
+   "location": "Northminster Presbyterian Church, 4324 Clairemont Mesa Blvd, San Diego, CA 92117",
+   "url": "https://www.sdicscouting.org/leading-scouts/districts/coastal-sage"
   },
   {
    "uid": "cope-weekend-2027-12",
