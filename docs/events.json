@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-03T15:52:34Z",
- "updated_at": "2026-12-02T11:48:04Z",
+ "checked_at": "2026-12-04T21:31:14Z",
+ "updated_at": "2026-12-04T21:31:14Z",
  "tracking_since": "2026-10-08T01:50:57Z",
  "events": [
   {
@@ -767,6 +767,15 @@
    "time": "6:30 PM – 8:00 PM",
    "location": "Northminster Presbyterian Church, 4324 Clairemont Mesa Blvd, San Diego, CA 92117",
    "url": "https://www.sdicscouting.org/leading-scouts/districts/coastal-sage"
+  },
+  {
+   "uid": "university-of-scouting",
+   "title": "University of Scouting",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "time": null,
+   "location": "Point Loma Nazarene University, 3900 Lomaland Dr, San Diego, CA 92106",
+   "url": "https://www.sdicscouting.org/events/university-of-scouting"
   },
   {
    "uid": "community-adventure-day-5",
