@@ -1,6 +1,22 @@
 {
  "history": [
   {
+   "at": "2026-12-17T18:27:32Z",
+   "added": [
+    {
+     "uid": "programming-merit-badge-at-ucsd",
+     "title": "Programming Merit Badge",
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "time": null,
+     "location": "UCSD — Computer Science and Engineering (CSE) Building, 3235 Voigt Dr, La Jolla, CA 92093",
+     "url": "https://www.sdicscouting.org/events/programming-merit-badge-at-ucsd"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-15T10:49:08Z",
    "added": [],
    "removed": [

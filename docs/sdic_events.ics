@@ -313,6 +313,59 @@ LOCATION:Atherton Hall\, Scouting America\, 1207 Upas St\, San Diego\, CA
  92103\, USA
 END:VEVENT
 BEGIN:VEVENT
+UID:programming-merit-badge-at-ucsd@sdicscouting.org
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Programming Merit Badge
+DESCRIPTION:Programming Merit Badge\nPresented by ACM at UCSD\nWelcome to 
+ the Programming Merit Badge\, presented by ACM at UCSD held on Saturday\,
+  Feb. 6th from 8:45 AM to 4:00 PM! Please read through and every part of 
+ this document. If you have any questions\, please feel free to contact us
+  by email at\noutreach@acmucsd.org\n.\nPrerequisites\nThe Programming Mer
+ it Badge requires that all participants have watched the digital safety v
+ ideo as a prerequisite. Those videos are linked here:\nhttps://www.scouti
+ ng.org/training/youth/scouts-bsa/.\nClick on the button that looks like t
+ he icon below to view the video.\nYour Scout will not be allowed entrance
+  to the event without the above documentation.\nYou may write "deny" on t
+ he media release form\, but you must still put your contact information o
+ n the form. You may not waive the liability form. The forms have been att
+ ached for your convenience.\nItems to Bring\nBlue Card signed by your uni
+ t leader (Merit badge requirement).\nOne completed liability form (Requir
+ ed Documentation).\nOne completed media release form (Required Documentat
+ ion).\nClass A Uniform\nPacked lunch or money to buy lunch\nA writing ute
+ nsil\nWater bottle (Optional)\nParking\nPlease park in the Hopkins Parkin
+ g Structure in visitor or V spots (marked by a V on the lines of the park
+ ing space). We will have volunteers waiting at the bottom floor of the pa
+ rking garage helping to direct and guide participants to the CSE Building
+ .\n‍\nHopkins Parking Structure Address: 9800 Hopkins Dr\, La Jolla\, C
+ A 92093\n‍\nPlease keep in mind that\nACM at UCSD is not responsible fo
+ r any fees that you pay or may incur for parking.\nTrolley\nIf you would 
+ like to take the trolley\, the stop at UCSD’s campus is “\nUC San Die
+ go Central Campus\n”. From there\, you can use Google Maps or Apple Map
+ s to navigate to the CSE Building\, again this address:\n3235 Voigt Dr\, 
+ La Jolla\, CA 92093\n. We will have volunteers near the building on the s
+ treet.\nCheck-in\nPlease note that\neveryone should arrive by 9 AM\nfor c
+ heck-in. As there is a lot to cover in the lesson\, it is\nvery important
+ \nthat you\nshow up on time. Check-in will be at the front of the Compute
+ r Science and Engineering building.\nDuring check-in\, we will verify you
+ r contact information as well as make sure that you have completed the fo
+ llowing\nRequired Documentation.\nLunch\nUnfortunately\, lunch will not b
+ e provided. Please have your Scout bring their own lunch. There are food 
+ options available nearby at Price Center. However\, due to potential wait
+  times\, it would be better advised for Scouts to bring their own food.\n
+ ‍\nThank you so much for participating in this workshop presented by AC
+ M at UCSD and thank you for your continued patience and cooperation with 
+ us. Again\, if you have any questions or concerns in the meantime\, pleas
+ e feel free to direct them to outreach@acmucsd.org. We look forward to wo
+ rking with and seeing you at the workshop!\nLimited Enrollment to 70 scou
+ ts! — Free Event\n\nhttps://www.sdicscouting.org/events/programming-me
+ rit-badge-at-ucsd
+URL:https://www.sdicscouting.org/events/programming-merit-badge-at-ucsd
+LOCATION:UCSD — Computer Science and Engineering (CSE) Building\, 3235 V
+ oigt Dr\, La Jolla\, CA 92093
+END:VEVENT
+BEGIN:VEVENT
 UID:msr-work-party-feb@sdicscouting.org
 DTSTAMP:20270206T000000Z
 DTSTART;VALUE=DATE:20270206
