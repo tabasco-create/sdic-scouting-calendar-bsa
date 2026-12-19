@@ -1,6 +1,40 @@
 {
  "history": [
   {
+   "at": "2026-12-19T17:38:00Z",
+   "added": [
+    {
+     "uid": "honor-guard-training",
+     "title": "Honor Guard Training",
+     "start": "2027-01-31",
+     "end": "2027-01-31",
+     "time": null,
+     "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+     "url": "https://www.sdicscouting.org/events/honor-guard-training"
+    },
+    {
+     "uid": "pbr-velocity-tour",
+     "title": "PBR: Velocity Tour",
+     "start": "2027-02-05",
+     "end": "2027-02-05",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/pbr-velocity-tour"
+    },
+    {
+     "uid": "san-diego-fc-scout-night",
+     "title": "San Diego FC Scout Night",
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "time": null,
+     "location": "Snapdragon Stadium, 2101 Stadium Wy, San Diego, CA 92108",
+     "url": "https://www.sdicscouting.org/events/san-diego-fc-scout-night"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-17T18:27:32Z",
    "added": [
     {
