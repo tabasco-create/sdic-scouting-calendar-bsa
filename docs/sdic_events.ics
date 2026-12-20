@@ -5,20 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:scout-night-with-gulls-hockey@sdicscouting.org
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Scout Night with Gulls Hockey
-DESCRIPTION:Scout Night with Gulls Hockey\nBSA Gulls Hockey Night\nJoin th
- e San Diego Gulls for Scout Night on Saturday\, December 19\, featuring t
- he festive Winter Wonderland theme and Teddy Bear Toss! Bring a stuffed a
- nimal to donate\, enjoy special game-day experiences\, and cheer on the G
- ulls with fellow Scouts\, families\, and friends.\n‍\n\nhttps://www.sdi
- cscouting.org/events/scout-night-with-gulls-hockey
-URL:https://www.sdicscouting.org/events/scout-night-with-gulls-hockey
-END:VEVENT
-BEGIN:VEVENT
 UID:first-aid-merit-badge-day@sdicscouting.org
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
