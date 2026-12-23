@@ -5,23 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:emergency-preparedness-safety-mb@sdicscouting.org
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Emergency Preparedness & Safety MB
-DESCRIPTION:Emergency Preparedness & Safety MB\nEmergency Preparedness and
-  Safety Merit Badge\nCheck in starts:\n8:50am\nClass runs\n: 9:00am - 3:4
- 5pm\nPick up\n: 3:45pm - 4:00pm\nDesigned for ages 11-17. | Scouts will h
- ave the opportunity to earn the Emergency Preparedness and Safety Merit B
- adge\nCost:\n$65 | $20 per day for early check-in and late check-out: 8:3
- 0am - 5:00pm\nLunch is NOT included. You may bring a sack lunch. Youth mu
- st be pre-registered. NO WALK-IN'S.\n\nhttps://www.sdicscouting.org/event
- s/emergency-preparedness-safety-mb
-URL:https://www.sdicscouting.org/events/emergency-preparedness-safety-mb
-LOCATION:1207 Upas st. San Diego\, CA 92103\, US
-END:VEVENT
-BEGIN:VEVENT
 UID:american-red-cross-lifeguard-class-2026@sdicscouting.org
 DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261226
