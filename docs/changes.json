@@ -1,6 +1,67 @@
 {
  "history": [
   {
+   "at": "2026-12-30T20:14:44Z",
+   "added": [
+    {
+     "uid": "radio-merit-badge-on-uss-midway-january",
+     "title": "Radio Merit Badge",
+     "start": "2027-01-16",
+     "end": "2027-01-16",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-january"
+    },
+    {
+     "uid": "radio-merit-badge-on-uss-midway-march",
+     "title": "Radio Merit Badge",
+     "start": "2027-03-20",
+     "end": "2027-03-20",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-march"
+    },
+    {
+     "uid": "radio-merit-badge-on-uss-midway-may",
+     "title": "Radio Merit Badge",
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-may"
+    },
+    {
+     "uid": "radio-merit-badge-on-uss-midway-july",
+     "title": "Radio Merit Badge",
+     "start": "2027-07-17",
+     "end": "2027-07-17",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-july"
+    },
+    {
+     "uid": "radio-merit-badge-on-uss-midway-september",
+     "title": "Radio Merit Badge",
+     "start": "2027-09-18",
+     "end": "2027-09-18",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-september"
+    },
+    {
+     "uid": "radio-merit-badge-on-uss-midway-november",
+     "title": "Radio Merit Badge",
+     "start": "2027-11-20",
+     "end": "2027-11-20",
+     "time": null,
+     "location": "",
+     "url": "https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-november"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-24T19:31:57Z",
    "added": [
     {
