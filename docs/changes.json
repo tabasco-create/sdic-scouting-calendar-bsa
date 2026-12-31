@@ -1,6 +1,85 @@
 {
  "history": [
   {
+   "at": "2026-12-31T20:33:36Z",
+   "added": [
+    {
+     "uid": "eagle-project-counselor-training-jan",
+     "title": "Eagle Project Counselor Training",
+     "start": "2027-01-12",
+     "end": "2027-01-12",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-jan"
+    },
+    {
+     "uid": "eagle-project-counselor-training-feb",
+     "title": "Eagle Project Counselor Training",
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-feb"
+    },
+    {
+     "uid": "eagle-project-counselor-training-mar",
+     "title": "Eagle Project Counselor Training",
+     "start": "2027-03-09",
+     "end": "2027-03-09",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-mar"
+    },
+    {
+     "uid": "honor-guard-training-may",
+     "title": "Honor Guard Training",
+     "start": "2027-05-02",
+     "end": "2027-05-02",
+     "time": null,
+     "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+     "url": "https://www.sdicscouting.org/events/honor-guard-training-may"
+    },
+    {
+     "uid": "eagle-project-counselor-training-may",
+     "title": "Eagle Project Counselor Training",
+     "start": "2027-05-23",
+     "end": "2027-05-23",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-may"
+    },
+    {
+     "uid": "honor-guard-training-aug",
+     "title": "Honor Guard Training",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "time": null,
+     "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+     "url": "https://www.sdicscouting.org/events/honor-guard-training-aug"
+    },
+    {
+     "uid": "eagle-project-counselor-training-sept",
+     "title": "Eagle Project Counselor Training",
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "time": null,
+     "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+     "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-sept"
+    },
+    {
+     "uid": "honor-guard-training-oct",
+     "title": "Honor Guard Training",
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "time": null,
+     "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+     "url": "https://www.sdicscouting.org/events/honor-guard-training-oct"
+    }
+   ],
+   "removed": [],
+   "changed": []
+  },
+  {
    "at": "2026-12-30T20:14:44Z",
    "added": [
     {

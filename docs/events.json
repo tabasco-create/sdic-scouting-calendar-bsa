@@ -1,26 +1,8 @@
 {
- "checked_at": "2026-12-30T20:14:44Z",
- "updated_at": "2026-12-30T20:14:44Z",
+ "checked_at": "2026-12-31T20:33:36Z",
+ "updated_at": "2026-12-31T20:33:36Z",
  "tracking_since": "2026-10-08T01:50:57Z",
  "events": [
-  {
-   "uid": "american-red-cross-lifeguard-class-2026",
-   "title": "American Red Cross Lifeguard Class",
-   "start": "2026-12-26",
-   "end": "2026-12-30",
-   "time": null,
-   "location": "",
-   "url": "https://www.sdicscouting.org/events/american-red-cross-lifeguard-class-2026"
-  },
-  {
-   "uid": "nylt-save-the-date-winter-course-20261228",
-   "title": "NYLT - Winter Course",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "time": null,
-   "location": "San Diego Youth Aquatic Center, 1750 Fiesta Island Rd, San Diego, CA 92109",
-   "url": "https://www.sdicscouting.org/events/nylt-save-the-date-winter-course"
-  },
   {
    "uid": "first-aid-adult-cpr-and-aed-jan-2027",
    "title": "First Aid, Adult CPR, and AED",
@@ -74,6 +56,15 @@
    "time": null,
    "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
    "url": "https://www.sdicscouting.org/events/advancement-training"
+  },
+  {
+   "uid": "eagle-project-counselor-training-jan",
+   "title": "Eagle Project Counselor Training",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "time": null,
+   "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+   "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-jan"
   },
   {
    "uid": "roundtable-coastal-sage-20270114",
@@ -265,6 +256,15 @@
    "url": "https://www.sdicscouting.org/events/advancement-training-feb"
   },
   {
+   "uid": "eagle-project-counselor-training-feb",
+   "title": "Eagle Project Counselor Training",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "time": null,
+   "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+   "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-feb"
+  },
+  {
    "uid": "haltt-session-4-mar-water-2027",
    "title": "HALTT Session IV: Water Trek",
    "start": "2027-03-03",
@@ -308,6 +308,15 @@
    "time": null,
    "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
    "url": "https://www.sdicscouting.org/events/advancement-training-mar"
+  },
+  {
+   "uid": "eagle-project-counselor-training-mar",
+   "title": "Eagle Project Counselor Training",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "time": null,
+   "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+   "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-mar"
   },
   {
    "uid": "roundtable-coastal-sage-20270311",
@@ -490,6 +499,15 @@
    "url": "https://www.sdicscouting.org/events/msr-work-party-may"
   },
   {
+   "uid": "honor-guard-training-may",
+   "title": "Honor Guard Training",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "time": null,
+   "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+   "url": "https://www.sdicscouting.org/events/honor-guard-training-may"
+  },
+  {
    "uid": "life-to-eagle-workshop-may",
    "title": "Life to Eagle Workshop",
    "start": "2027-05-02",
@@ -623,6 +641,15 @@
    "time": null,
    "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
    "url": "https://www.sdicscouting.org/events/advancement-training-may"
+  },
+  {
+   "uid": "eagle-project-counselor-training-may",
+   "title": "Eagle Project Counselor Training",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "time": null,
+   "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+   "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-may"
   },
   {
    "uid": "haltt-session-4-jun-water-2027",
@@ -769,6 +796,15 @@
    "url": "https://www.sdicscouting.org/events/summer-camp-cfi-week-6"
   },
   {
+   "uid": "honor-guard-training-aug",
+   "title": "Honor Guard Training",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "time": null,
+   "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+   "url": "https://www.sdicscouting.org/events/honor-guard-training-aug"
+  },
+  {
    "uid": "roundtable-coastal-sage-20270812",
    "title": "Coastal Sage Roundtable",
    "start": "2027-08-12",
@@ -859,6 +895,15 @@
    "url": "https://www.sdicscouting.org/events/advancement-training-sept"
   },
   {
+   "uid": "eagle-project-counselor-training-sept",
+   "title": "Eagle Project Counselor Training",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "time": null,
+   "location": "Camp Balboa, Atherton Hall – 1207 Upas Street, SD CA 92103",
+   "url": "https://www.sdicscouting.org/events/eagle-project-counselor-training-sept"
+  },
+  {
    "uid": "cope-weekend-2027-10",
    "title": "Project C.O.P.E.",
    "start": "2027-10-08",
@@ -902,6 +947,15 @@
    "time": null,
    "location": "",
    "url": "https://www.sdicscouting.org/events/first-aid-adult-cpr-and-aed-oct-2027"
+  },
+  {
+   "uid": "honor-guard-training-oct",
+   "title": "Honor Guard Training",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "time": null,
+   "location": "Camp Balboa, San Diego-Imperial Council, Scouting America, 1207 Upas St, San Diego, CA 92103, USA",
+   "url": "https://www.sdicscouting.org/events/honor-guard-training-oct"
   },
   {
    "uid": "wilderness-and-remote-first-aid-oct-2027",

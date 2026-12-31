@@ -5,35 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SDIC Scouting Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:american-red-cross-lifeguard-class-2026@sdicscouting.org
-DTSTAMP:20261226T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261231
-SUMMARY:American Red Cross Lifeguard Class
-DESCRIPTION:American Red Cross Lifeguard Class\nSave the Date\nCANCELED\n\
- nhttps://www.sdicscouting.org/events/american-red-cross-lifeguard-class-2
- 026
-URL:https://www.sdicscouting.org/events/american-red-cross-lifeguard-class
- -2026
-END:VEVENT
-BEGIN:VEVENT
-UID:nylt-save-the-date-winter-course-20261228@sdicscouting.org
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261231
-SUMMARY:NYLT - Winter Course
-DESCRIPTION:NYLT - Winter Course\nNYLT\n2 Weekends: December 28-30\, 2026
-  & January 16-18\, 2027 (Must Attend Both Weekends)\nNational Youth Lead
- ership Training (NYLT) is an exciting\, action-packed program designed fo
- r councils to provide youth members with leadership skills and experience
-  they can use in their home troops and in other situations demanding lead
- ership of self and others.\n\nhttps://www.sdicscouting.org/events/nylt-sa
- ve-the-date-winter-course
-URL:https://www.sdicscouting.org/events/nylt-save-the-date-winter-course
-LOCATION:San Diego Youth Aquatic Center\, 1750 Fiesta Island Rd\, San Dieg
- o\, CA 92109
-END:VEVENT
-BEGIN:VEVENT
 UID:msr-work-party-jan@sdicscouting.org
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270102
@@ -148,6 +119,23 @@ DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to
  f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
  ting.org/events/advancement-training
 URL:https://www.sdicscouting.org/events/advancement-training
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
+UID:eagle-project-counselor-training-jan@sdicscouting.org
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Eagle Project Counselor Training
+DESCRIPTION:Eagle Project Counselor Training\nAdvancement Training\nWould 
+ you like to become an Eagle Scout Service Project Counselor OR renew your
+  training?\n‍\nThis is an opportunity to hear all of the latest informa
+ tion that you need to know in order to effectively work with prospective 
+ Eagle Scouts.\n‍\nIt is also helpful if you wish to serve on an Eagle S
+ cout Board of Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://
+ www.sdicscouting.org/events/eagle-project-counselor-training-jan
+URL:https://www.sdicscouting.org/events/eagle-project-counselor-training-j
+ an
 LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
 END:VEVENT
 BEGIN:VEVENT
@@ -579,6 +567,23 @@ URL:https://www.sdicscouting.org/events/advancement-training-feb
 LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
 END:VEVENT
 BEGIN:VEVENT
+UID:eagle-project-counselor-training-feb@sdicscouting.org
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Eagle Project Counselor Training
+DESCRIPTION:Eagle Project Counselor Training\nAdvancement Training\nWould 
+ you like to become an Eagle Scout Service Project Counselor OR renew your
+  training?\n‍\nThis is an opportunity to hear all of the latest informa
+ tion that you need to know in order to effectively work with prospective 
+ Eagle Scouts.\n‍\nIt is also helpful if you wish to serve on an Eagle S
+ cout Board of Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://
+ www.sdicscouting.org/events/eagle-project-counselor-training-feb
+URL:https://www.sdicscouting.org/events/eagle-project-counselor-training-f
+ eb
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
 UID:haltt-session-4-mar-water-2027@sdicscouting.org
 DTSTAMP:20270303T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -670,6 +675,23 @@ DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to
  f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
  ting.org/events/advancement-training-mar
 URL:https://www.sdicscouting.org/events/advancement-training-mar
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
+UID:eagle-project-counselor-training-mar@sdicscouting.org
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Eagle Project Counselor Training
+DESCRIPTION:Eagle Project Counselor Training\nAdvancement Training\nWould 
+ you like to become an Eagle Scout Service Project Counselor OR renew your
+  training?\n‍\nThis is an opportunity to hear all of the latest informa
+ tion that you need to know in order to effectively work with prospective 
+ Eagle Scouts.\n‍\nIt is also helpful if you wish to serve on an Eagle S
+ cout Board of Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://
+ www.sdicscouting.org/events/eagle-project-counselor-training-mar
+URL:https://www.sdicscouting.org/events/eagle-project-counselor-training-m
+ ar
 LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
 END:VEVENT
 BEGIN:VEVENT
@@ -1128,6 +1150,22 @@ DESCRIPTION:Life to Eagle Workshop\nLearn How To:\n• Choose an appropria
 URL:https://www.sdicscouting.org/events/life-to-eagle-workshop-may
 END:VEVENT
 BEGIN:VEVENT
+UID:honor-guard-training-may@sdicscouting.org
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Honor Guard Training
+DESCRIPTION:Honor Guard Training\nHONOR — SERVICE — COMMITMENT\nThis t
+ raining will cover history and etiquette\, indoor and outdoor flag ceremo
+ nies\, flag retirement and more.\nTraining is open to all registered Scou
+ ts and Adults.\n1-4pm\, Snacks provided\, Cost is $10 a person.\nContact\
+ n: Alex Bedoya\,\nkhanito@aol.com\n\nhttps://www.sdicscouting.org/events/
+ honor-guard-training-may
+URL:https://www.sdicscouting.org/events/honor-guard-training-may
+LOCATION:Camp Balboa\, San Diego-Imperial Council\, Scouting America\, 120
+ 7 Upas St\, San Diego\, CA 92103\, USA
+END:VEVENT
+BEGIN:VEVENT
 UID:trades-merit-badges-day@sdicscouting.org
 DTSTAMP:20270508T000000Z
 DTSTART;VALUE=DATE:20270508
@@ -1373,6 +1411,23 @@ URL:https://www.sdicscouting.org/events/advancement-training-may
 LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
 END:VEVENT
 BEGIN:VEVENT
+UID:eagle-project-counselor-training-may@sdicscouting.org
+DTSTAMP:20270523T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Eagle Project Counselor Training
+DESCRIPTION:Eagle Project Counselor Training\nAdvancement Training\nWould 
+ you like to become an Eagle Scout Service Project Counselor OR renew your
+  training?\n‍\nThis is an opportunity to hear all of the latest informa
+ tion that you need to know in order to effectively work with prospective 
+ Eagle Scouts.\n‍\nIt is also helpful if you wish to serve on an Eagle S
+ cout Board of Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://
+ www.sdicscouting.org/events/eagle-project-counselor-training-may
+URL:https://www.sdicscouting.org/events/eagle-project-counselor-training-m
+ ay
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
 UID:haltt-session-4-jun-water-2027@sdicscouting.org
 DTSTAMP:20270602T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -1612,6 +1667,22 @@ LOCATION:San Diego Youth Aquatic Center\, 1750 Fiesta Island Rd\, San Dieg
  o\, CA 92109
 END:VEVENT
 BEGIN:VEVENT
+UID:honor-guard-training-aug@sdicscouting.org
+DTSTAMP:20270801T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Honor Guard Training
+DESCRIPTION:Honor Guard Training\nHONOR — SERVICE — COMMITMENT\nThis t
+ raining will cover history and etiquette\, indoor and outdoor flag ceremo
+ nies\, flag retirement and more.\nTraining is open to all registered Scou
+ ts and Adults.\n1-4pm\, Snacks provided\, Cost is $10 a person.\nContact\
+ n: Alex Bedoya\,\nkhanito@aol.com\n\nhttps://www.sdicscouting.org/events/
+ honor-guard-training-aug
+URL:https://www.sdicscouting.org/events/honor-guard-training-aug
+LOCATION:Camp Balboa\, San Diego-Imperial Council\, Scouting America\, 120
+ 7 Upas St\, San Diego\, CA 92103\, USA
+END:VEVENT
+BEGIN:VEVENT
 UID:roundtable-coastal-sage-20270812@sdicscouting.org
 DTSTAMP:20270812T000000Z
 DTSTART;TZID=America/Los_Angeles:20270812T183000
@@ -1739,23 +1810,6 @@ URL:https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-se
  ptember
 END:VEVENT
 BEGIN:VEVENT
-UID:haltt-session-3-sept-2027@sdicscouting.org
-DTSTAMP:20270925T000000Z
-DTSTART;VALUE=DATE:20270925
-DTEND;VALUE=DATE:20270927
-SUMMARY:HALTT Session III
-DESCRIPTION:HALTT Session III\nThis 40-hour course prepares unit leaders f
- or backpacking trips.\nThis 40-hour course prepares unit leaders for basi
- c backpacking and wilderness camping trips. Topics include: leadership\, 
- trek planning\, equipment\, food\, health and safety\, map and compass\, 
- awards\, and conservation. Leaders completing sessions I\, II\, and III r
- eceive a patch and numbered card.\n\nhttps://www.sdicscouting.org/events/
- haltt-session-3-sept-2027
-URL:https://www.sdicscouting.org/events/haltt-session-3-sept-2027
-LOCATION:Mataguay Scout Ranch\, Mataguay Rd\, Santa Ysabel\, CA 92070\, US
- A
-END:VEVENT
-BEGIN:VEVENT
 UID:community-adventure-day-6@sdicscouting.org
 DTSTAMP:20270925T000000Z
 DTSTART;VALUE=DATE:20270925
@@ -1773,6 +1827,23 @@ URL:https://www.sdicscouting.org/events/community-adventure-day-6
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92076
 END:VEVENT
 BEGIN:VEVENT
+UID:haltt-session-3-sept-2027@sdicscouting.org
+DTSTAMP:20270925T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:HALTT Session III
+DESCRIPTION:HALTT Session III\nThis 40-hour course prepares unit leaders f
+ or backpacking trips.\nThis 40-hour course prepares unit leaders for basi
+ c backpacking and wilderness camping trips. Topics include: leadership\, 
+ trek planning\, equipment\, food\, health and safety\, map and compass\, 
+ awards\, and conservation. Leaders completing sessions I\, II\, and III r
+ eceive a patch and numbered card.\n\nhttps://www.sdicscouting.org/events/
+ haltt-session-3-sept-2027
+URL:https://www.sdicscouting.org/events/haltt-session-3-sept-2027
+LOCATION:Mataguay Scout Ranch\, Mataguay Rd\, Santa Ysabel\, CA 92070\, US
+ A
+END:VEVENT
+BEGIN:VEVENT
 UID:advancement-training-sept@sdicscouting.org
 DTSTAMP:20270926T000000Z
 DTSTART;VALUE=DATE:20270926
@@ -1786,6 +1857,23 @@ DESCRIPTION:Advancement Training\nAdvancement Training\nWould you like to
  f Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://www.sdicscou
  ting.org/events/advancement-training-sept
 URL:https://www.sdicscouting.org/events/advancement-training-sept
+LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
+END:VEVENT
+BEGIN:VEVENT
+UID:eagle-project-counselor-training-sept@sdicscouting.org
+DTSTAMP:20270926T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Eagle Project Counselor Training
+DESCRIPTION:Eagle Project Counselor Training\nAdvancement Training\nWould 
+ you like to become an Eagle Scout Service Project Counselor OR renew your
+  training?\n‍\nThis is an opportunity to hear all of the latest informa
+ tion that you need to know in order to effectively work with prospective 
+ Eagle Scouts.\n‍\nIt is also helpful if you wish to serve on an Eagle S
+ cout Board of Review.\nEmail RSVP to: doris.mccarthy@sdsu.edu\n\nhttps://
+ www.sdicscouting.org/events/eagle-project-counselor-training-sept
+URL:https://www.sdicscouting.org/events/eagle-project-counselor-training-s
+ ept
 LOCATION:Camp Balboa\, Atherton Hall – 1207 Upas Street\, SD CA 92103
 END:VEVENT
 BEGIN:VEVENT
@@ -1883,6 +1971,22 @@ DESCRIPTION:Community Adventure Day\nSave the Date\nThis event is open hou
 URL:https://www.sdicscouting.org/events/community-adventure-day-7
 LOCATION:Camp Bashor at Otay Lakes County Park\, 2270 Wueste Rd\, Chula Vi
  sta\, CA 91915
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-guard-training-oct@sdicscouting.org
+DTSTAMP:20271017T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Honor Guard Training
+DESCRIPTION:Honor Guard Training\nHONOR — SERVICE — COMMITMENT\nThis t
+ raining will cover history and etiquette\, indoor and outdoor flag ceremo
+ nies\, flag retirement and more.\nTraining is open to all registered Scou
+ ts and Adults.\n1-4pm\, Snacks provided\, Cost is $10 a person.\nContact\
+ n: Alex Bedoya\,\nkhanito@aol.com\n\nhttps://www.sdicscouting.org/events/
+ honor-guard-training-oct
+URL:https://www.sdicscouting.org/events/honor-guard-training-oct
+LOCATION:Camp Balboa\, San Diego-Imperial Council\, Scouting America\, 120
+ 7 Upas St\, San Diego\, CA 92103\, USA
 END:VEVENT
 BEGIN:VEVENT
 UID:wilderness-and-remote-first-aid-oct-2027@sdicscouting.org
@@ -2005,17 +2109,6 @@ URL:https://www.sdicscouting.org/events/2027-nov-unit-backpacking
 LOCATION:Mataguay Scout Ranch\, 27955 CA-79\, Santa Ysabel\, CA 92082
 END:VEVENT
 BEGIN:VEVENT
-UID:dutch-oven-cooking-day@sdicscouting.org
-DTSTAMP:20271120T000000Z
-DTSTART;VALUE=DATE:20271120
-DTEND;VALUE=DATE:20271121
-SUMMARY:Dutch Oven Cooking Day
-DESCRIPTION:Dutch Oven Cooking Day\nSave the Date\nMore details to come so
- on!\n\nhttps://www.sdicscouting.org/events/dutch-oven-cooking-day
-URL:https://www.sdicscouting.org/events/dutch-oven-cooking-day
-LOCATION:Camp Balboa\, 1207 Upas Street\, San Diego\, CA 92103
-END:VEVENT
-BEGIN:VEVENT
 UID:radio-merit-badge-on-uss-midway-november@sdicscouting.org
 DTSTAMP:20271120T000000Z
 DTSTART;VALUE=DATE:20271120
@@ -2035,6 +2128,17 @@ DESCRIPTION:Radio Merit Badge\nComplete your Radio Merit Badge aboard the\
  uting.org/events/radio-merit-badge-on-uss-midway-november
 URL:https://www.sdicscouting.org/events/radio-merit-badge-on-uss-midway-no
  vember
+END:VEVENT
+BEGIN:VEVENT
+UID:dutch-oven-cooking-day@sdicscouting.org
+DTSTAMP:20271120T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Dutch Oven Cooking Day
+DESCRIPTION:Dutch Oven Cooking Day\nSave the Date\nMore details to come so
+ on!\n\nhttps://www.sdicscouting.org/events/dutch-oven-cooking-day
+URL:https://www.sdicscouting.org/events/dutch-oven-cooking-day
+LOCATION:Camp Balboa\, 1207 Upas Street\, San Diego\, CA 92103
 END:VEVENT
 BEGIN:VEVENT
 UID:complete-angler-weekend@sdicscouting.org
